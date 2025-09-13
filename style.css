@@ -1,0 +1,299 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.minibox{
+    width: 1440px;
+    height: 89px;
+    border-bottom-width: 1px;
+    background: #FFFFFF;
+    border-bottom: 1px solid #EEEEF4;
+    display: flex;
+    margin: 0px 112px;
+}
+.yozuv{
+    font-family: Plus Jakarta Sans;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    color: #101010;
+    list-style: none;
+      margin: 29px 20px;
+}
+.yozuvbox{
+    display: flex;
+    gap: 70px;
+}
+.ula{
+    display: flex;
+    gap: 10px;
+}
+.yozuv2{
+    margin: 20px 20px;
+}
+.knopka{
+    width: 156px;
+    height: 41px;
+    border-radius: 6px;
+    padding-top: 12px;
+    padding-right: 24px;
+    padding-bottom: 12px;
+    padding-left: 24px;
+    margin: 24px 1172px;
+    background: #101010;
+
+}
+.yozuv2:hover{
+    color: grey;
+}
+.yozuv:hover{
+    color: #1AAB7B;
+}
+.yozuv1{
+    color: #FFFFFF;
+    font-family: Plus Jakarta Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+
+}
+.knopka:hover{
+    background: #FFFFFF;
+    border: 1px solid #1AAB7B
+}
+.yozuv1:hover{
+    color: #1AAB7B;
+}
+.yozuv2:active{
+    color: darkgrey;
+}
+.yozuv:active{
+    color: #1AAB7B;
+    opacity: 0,5px;
+}
+.knopka:active{
+    background: grey;
+    color: white;
+}
+.yozuv1:active{
+    color: white;
+
+}
+.minibox1{
+    width: 1000px;
+    height: 333px;
+    gap: 700px;
+    display: flex;
+    
+}
+.yozuv3{
+    font-family: Plus Jakarta Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 56px;
+    margin: 70px 112px ;
+    width: 550px;
+    height: 333px;
+}
+.yozuvbox1{
+    width: 700px;
+    height: 400px;
+
+}
+.knopka1{
+    width: 168px;
+    height: 59px;
+    gap: 10px;
+    border-radius: 6px;
+    background: #1AAB7B;
+    margin: 0px 112px;
+}
+.knopka1:hover{
+    background: #FFFFFF;
+    border: 1.5px solid #1AAB7B
+}
+.knopka1:active{
+    opacity: 70%;
+    background: #1AAB7B;
+
+}
+.yozuv4{
+    font-family: Plus Jakarta Sans;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 120%;
+letter-spacing: 0px;
+text-align: center;
+color: #FFFFFF;
+}
+.yozuv5{
+    font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 36px;
+text-align: center;
+margin: 610px 529px 50px 1px;
+}
+.minibox2{
+    width: 384px;
+    height: 358px;
+    border-radius: 6px;
+    background:rgb(185, 185, 185) ;
+    margin: 1px 112px;
+    border: 2px solid #E1E7ED;
+    opacity: 1px;
+}
+.yozuv6{
+    font-family: Plus Jakarta Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    color: black;
+    margin: 1px 80px;
+}
+.yozuv7{
+    font-family: Plus Jakarta Sans;
+    font-weight: 400;
+    font-size: 18px;
+    width: 324px;
+    height: 135px;
+    color: #FFFFFF;
+    margin: 20px 40px;
+}
+.yozuv8{
+    font-family: Plus Jakarta Sans;
+    font-weight: 700;
+    font-size: 20px;
+    font-variant: small-caps;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    color: black;
+    margin: 90px 30px;
+}
+.yozuv6:hover{
+    font-family: Plus Jakarta Sans;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    color: white;
+    margin: 1px 80px;
+}
+.yozuv7:hover{
+    font-family: Plus Jakarta Sans;
+    font-weight: 400;
+    font-size: 18px;
+    width: 324px;
+    height: 135px;
+    color: #FFFFFF;
+    margin: 20px 40px;
+}
+.yozuv8:hover{
+    font-family: Plus Jakarta Sans;
+    font-weight: 700;
+    font-size: 20px;
+    font-variant: small-caps;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    color: #FFFFFF;
+    margin: 90px 30px;
+}
+.minibox2:hover{
+    background: #1AAB7B;
+
+}
+.megabox2{
+    width: 2300px;
+    height: 800px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.megabox1{
+    width: 1216px;
+    height: 772px;
+    opacity: 1;
+    background: #F2F4F6;
+    margin: 1px 112px;
+}
+.yozuv9{
+    width: 411px;
+    height: 100px;
+    font-family: Plus Jakarta Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    margin: 1px 450px;
+}
+.bgbox{
+    background-image: url(bg123.png);
+    width: 1100px;
+    height: 650px;
+    opacity: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.minibox3{
+    width: 565px;
+    height: 434px;
+    opacity: 0,1px;
+    background-color:  rgb(0, 0, 0,0.7) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+    gap: 10px;
+}
+.minibox4{
+    width: 463.23809814453125px;
+    height: 46px;
+    opacity: 1;
+    border-bottom: 3px solid #ffffff;
+    opacity: 0.5;
+}
+.yozuv10{
+    font-family: Plus Jakarta Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    color: #FFFFFF;
+    display: flex;
+    opacity: 1;
+}
+.yozuvbox2{
+    width: 463.23809814453125px;
+    height: 46px;
+    opacity: 1;
+    border-bottom: 3px solid #ffffff;
+    opacity: 0.5;
+}
+.knopka2{
+    width: 168px;
+    height: 59px;
+    gap: 10px;
+    border-radius: 6px;
+    background: #1AAB7B;
+    margin: 0px 112px;
+}
+.minibox9{
+    width: 1440px;
+    height: 89px;
+    border-bottom-width: 1px;
+    background: black;
+    border-bottom: 1px solid #EEEEF4;
+    display: flex;
+    justify-content: space-between;
+}
+.yozuv11{
+    margin: 20px 20px;
+    color: white;
+}
+.minibox5{
+    width: 152px;
+    height: 50px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    gap: 10px;
+}
